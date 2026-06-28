@@ -1,0 +1,1054 @@
+/* Alertas */
+.alert {
+    padding: 15px;
+    margin: 15px 30px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.alert-info {
+    color: #0c5460;
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+}
+
+/* Pestañas */
+.tabs {
+    display: flex;
+    margin: 20px 30px;
+    border-bottom: 2px solid #dc3545;
+    background: white;
+    border-radius: 8px 8px 0 0;
+    overflow: hidden;
+}
+
+.tab {
+    padding: 15px 25px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    color: #333;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    flex: 1;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+}
+
+.tab.active {
+    background-color: #dc3545;
+    color: white;
+}
+
+.tab:hover:not(.active) {
+    background-color: #e9ecef;
+    color: #dc3545;
+}
+
+/* Indicador visual adicional para la pestaña activa */
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 2px 2px 0 0;
+}
+
+.tab-content {
+    display: none;
+    padding: 20px 30px;
+    background: white;
+    margin: 0 30px 20px;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tabla de usuarios */
+#tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+#tabla th, #tabla td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+#tabla th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dc3545;
+}
+
+#tabla tr:hover {
+    background-color: #f8f9fa;
+}
+
+.usuario-actual {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-left: 5px;
+}
+
+/* Formularios en línea */
+.form-inline {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.form-inline select {
+    flex: 1;
+    min-width: 150px;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Contenedor de acciones */
+.table-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.acciones-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Botones específicos de administración */
+.btn {
+    background-color: #6c757d;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.text-muted {
+    color: #6c757d !important;
+    font-style: italic;
+    font-size: 12px;
+}
+
+/* Contenedores de roles y permisos */
+.rol-container {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #dc3545;
+}
+
+.permisos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.permiso-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.permiso-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.permiso-item label {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.permiso-item input[type="checkbox"] {
+    margin-right: 10px;
+    margin-top: 3px;
+    transform: scale(1.2);
+}
+
+.permiso-item .text-muted {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #6c757d !important;
+}
+
+/* Acciones de formulario */
+.form-actions {
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Modal de edición */
+#modalEditarUsuario .modal-content {
+    max-width: 500px;
+    margin: 10% auto;
+}
+
+#modalEditarUsuario .form-group {
+    margin-bottom: 20px;
+}
+
+#modalEditarUsuario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+#modalEditarUsuario input[type="text"],
+#modalEditarUsuario input[type="password"],
+#modalEditarUsuario select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+#modalEditarUsuario input:focus,
+#modalEditarUsuario select:focus {
+    border-color: #dc3545;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+/* Estilos para los títulos de las secciones activas */
+.tab-content h2 {
+    color: #dc3545;
+    border-bottom: 2px solid #dc3545;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.rol-container h3 {
+    color: #dc3545;
+    border-bottom: 1px solid #dc3545;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   FORMULARIO DE NUEVO USUARIO - MEJORADO
+   ========================================== */
+
+/* Contenedor principal del formulario */
+#nuevo .tab-content {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#nuevo form {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#nuevo .form-group {
+    margin-bottom: 25px;
+}
+
+#nuevo .form-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+#nuevo .form-group label::after {
+    content: " *";
+    color: #dc3545;
+}
+
+#nuevo .form-group label i {
+    color: #dc3545;
+    width: 16px;
+    text-align: center;
+}
+
+#nuevo .form-group input[type="text"],
+#nuevo .form-group input[type="password"],
+#nuevo .form-group select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+    background: white;
+    box-sizing: border-box;
+}
+
+#nuevo .form-group input:focus,
+#nuevo .form-group select:focus {
+    border-color: #dc3545;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+    transform: translateY(-1px);
+}
+
+#nuevo .form-group input:hover,
+#nuevo .form-group select:hover {
+    border-color: #adb5bd;
+}
+
+#nuevo .form-group input::placeholder {
+    color: #6c757d;
+    opacity: 0.7;
+}
+
+/* Estilo mejorado para select */
+#nuevo select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    padding-right: 45px;
+}
+
+/* Botón del formulario */
+#nuevo .btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+#nuevo .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
+    background: linear-gradient(135deg, #c82333 0%, #dc3545 100%);
+}
+
+#nuevo .btn:active {
+    transform: translateY(0);
+}
+
+/* Textos de ayuda */
+.help-text {
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 6px;
+    display: block;
+    font-style: italic;
+}
+
+/* Título del formulario */
+#nuevo h2 {
+    text-align: center;
+    color: #dc3545;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #dc3545;
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#nuevo h2 i {
+    font-size: 1.3em;
+}
+
+/* Animación para el formulario */
+#nuevo.tab-content.active {
+    animation: slideUpForm 0.4s ease;
+}
+
+@keyframes slideUpForm {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   ESTILOS PARA VALIDACIONES Y ERRORES
+   ========================================== */
+
+.input-error {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5 !important;
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+}
+
+.error-message i {
+    font-size: 10px;
+}
+
+/* Efecto para campos válidos */
+.input-valid {
+    border-color: #28a745 !important;
+    background-color: #f8fff9 !important;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+   @media (max-width: 768px) {
+
+    /* 1. AJUSTES DE ESTRUCTURA */
+    #contenido-principal {
+        margin-left: 0 !important;
+        width: 100%;
+        padding-top: 70px;
+    }
+
+    #menu-lateral {
+        transform: translateX(-100%);
+        width: 100%;
+        position: fixed;
+        z-index: 1002;
+    }
+    
+    #menu-lateral.abierto { transform: translateX(0); }
+
+    #btn-menu {
+        display: flex !important;
+        position: fixed !important;
+        top: 15px !important;
+        left: 15px !important;
+        z-index: 1005;
+    }
+    
+    #cabecera {
+        padding-left: 60px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    /* 2. PESTAÑAS (TABS) EN COLUMNA */
+    .tabs {
+        flex-direction: column;
+        border-bottom: none;
+        margin: 10px 15px;
+    }
+
+    .tab {
+        width: 100%;
+        margin-bottom: 5px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+    .tab.active::after { display: none; }
+
+    /* ==============================================
+       TRANSFORMACIÓN A TARJETAS (CARD VIEW) - USUARIOS
+       ============================================== */
+    
+    #tabla thead { display: none; } /* Ocultar encabezados */
+
+    #tabla table, #tabla tbody {
+        display: block;
+        width: 100%;
+    }
+
+    /* CADA USUARIO ES UNA TARJETA */
+    #tabla tbody tr {
+        display: flex;
+        flex-direction: column;
+        background: white;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        border: 1px solid #e0e0e0;
+        overflow: hidden;
+    }
+
+    #tabla td {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 15px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    /* COLUMNA 1: NOMBRE DE USUARIO (Cabecera Roja) */
+    /* En tu captura se ve que el nombre es la primera columna */
+    #tabla td:first-child {
+        background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%);
+        color: white;
+        font-weight: 700;
+        font-size: 1.1rem;
+        border-bottom: none;
+        position: relative;
+    }
+    
+    /* Limpiamos cualquier etiqueta 'before' que venga de otros estilos */
+    #tabla td:first-child::before { content: none !important; }
+    
+    #tabla td:first-child .usuario-actual {
+        color: #ffc107; /* Color amarillo para resaltar "(Tú)" en fondo rojo */
+        margin-left: 5px;
+    }
+
+    /* COLUMNA 2: ROL ACTUAL */
+    #tabla td:nth-child(2) {
+        background-color: #fff;
+        font-weight: 500;
+        color: #333;
+    }
+    
+    /* Etiqueta Correcta para Usuarios */
+    #tabla td:nth-child(3)::before {
+        content: "Cambiar Rol: " !important; /* El texto correcto */
+        font-weight: 700;
+        color: #dc3545; /* Rojo institucional */
+        display: block;
+        margin-bottom: 5px;
+        font-size: 0.95rem;
+    }
+
+    /* Aseguramos que el fondo sea correcto */
+    #tabla td:nth-child(3) {
+        background-color: #f8f9fa !important;
+        padding-top: 15px;
+    }
+
+    /* Ajuste extra por si acaso el botón se ve mal */
+    .acciones-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* COLUMNA 3: CAMBIAR ROL (FORMULARIO) */
+    #tabla td:last-child {
+        border-bottom: none;
+        background-color: #f8f9fa;
+        padding-top: 15px;
+    }
+    
+    /* ELIMINAR ETIQUETAS DE 'APELLIDOS' O 'CÉDULA' AQUÍ */
+    #tabla td:last-child::before {
+        content: "Acciones: " !important;
+        font-weight: 700;
+        color: #666;
+        display: block;
+        margin-bottom: 10px;
+        font-size: 0.9em;
+    }
+
+    /* Arreglar formulario en móvil */
+    .form-inline {
+        flex-direction: column !important;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .form-inline select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        margin-bottom: 5px;
+    }
+
+    .acciones-container .btn, #tabla .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 12px;
+        margin: 0;
+    }
+
+    /* Ajustes para Modales */
+    #modalEditarUsuario .modal-content {
+        width: 95%;
+        margin: 15% auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .tabs {
+        margin: 5px 10px;
+    }
+    
+    .tab {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    
+    .tab-content {
+        margin: 0 10px 10px;
+        padding: 10px;
+    }
+    
+    .rol-container {
+        padding: 15px;
+    }
+    
+    .permiso-item {
+        padding: 12px;
+    }
+    
+    .tab-content h2 {
+        font-size: 1.3rem;
+    }
+    
+    /* Responsive móvil para formulario */
+    #nuevo .tab-content {
+        padding: 10px;
+        margin: 0 10px;
+    }
+    
+    #nuevo form {
+        padding: 15px;
+    }
+    
+    #nuevo .btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    #nuevo h2 {
+        font-size: 1.3rem;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* Efecto de focus mejorado para grupos de formulario */
+#nuevo .form-group:focus-within label {
+    color: #dc3545;
+}
+
+/* Mejora visual para campos deshabilitados */
+#nuevo .form-group input:disabled,
+#nuevo .form-group select:disabled {
+    background-color: #e9ecef;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Estilo para mensajes de éxito */
+.success-message {
+    color: #28a745;
+    font-size: 12px;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.success-message i {
+    font-size: 10px;
+}
+
+/* ==========================================
+   NOTIFICACIONES DE ÉXITO Y ELIMINACIÓN
+   ========================================== */
+
+.notificacion-exito, .notificacion-eliminacion {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    z-index: 3000;
+    text-align: center;
+    max-width: 300px;
+    width: 90%;
+    animation: slideInNotificacion 0.5s ease;
+    display: none;
+}
+
+@keyframes slideInNotificacion {
+    from { opacity: 0; transform: translate(-50%, -60%); }
+    to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.circulo-exito, .circulo-eliminacion {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    animation: escalaCirculo 0.5s ease;
+}
+
+@keyframes escalaCirculo {
+    0% { transform: scale(0); }
+    70% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Círculo verde para éxito (CREACIÓN y EDICIÓN) */
+.circulo-exito {
+    background: #28a745; /* Verde para éxito */
+}
+
+/* Círculo rojo para eliminación */
+.circulo-eliminacion {
+    background: #dc3545; /* Rojo para eliminación */
+}
+
+.flecha-exito, .icono-eliminacion {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto;
+}
+
+.flecha-exito svg, .icono-eliminacion svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* AMBOS USAN EL MISMO CHECK AHORA */
+.flecha-exito .check-path, 
+.icono-eliminacion .check-path {
+    stroke: white;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+    stroke-dasharray: 50;
+    stroke-dashoffset: 50;
+}
+/* Check para éxito (más rápido) */
+.flecha-exito .check-path {
+    animation: dibujarIcono 0.8s ease-out 0.3s forwards;
+}
+
+/* Check para eliminación (velocidad actual) */
+.icono-eliminacion .check-path {
+    animation: dibujarIcono 0.8s ease-out 0.3s forwards;
+}
+
+@keyframes dibujarIcono {
+    to { stroke-dashoffset: 0; }
+}
+
+.mensaje-exito, .mensaje-eliminacion {
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: 600;
+    margin: 0;
+}
+
+#overlay-notificacion, #overlay-eliminacion {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 2999;
+    display: none;
+}
+
+.notificacion-eliminacion.mostrar, 
+#overlay-eliminacion.mostrar,
+.notificacion-exito.mostrar,
+#overlay-notificacion.mostrar {
+    display: block;
+}
+
+/* ==========================================
+   ANIMACIONES DE PULSO - IGUALES PARA TODAS LAS ACCIONES
+   ========================================== */
+
+/* Efecto de pulso para el éxito (círculo verde - CREACIÓN y EDICIÓN) */
+@keyframes pulse-verde {
+    0% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7); 
+    }
+    70% { 
+        transform: scale(1.05); 
+        box-shadow: 0 0 0 15px rgba(40, 167, 69, 0); 
+    }
+    100% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); 
+    }
+}
+
+.pulse-verde {
+    animation: pulse-verde 1s ease;
+}
+
+/* Efecto de pulso para la eliminación (círculo rojo) */
+@keyframes pulse-rojo {
+    0% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); 
+    }
+    70% { 
+        transform: scale(1.05); 
+        box-shadow: 0 0 0 15px rgba(220, 53, 69, 0); 
+    }
+    100% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); 
+    }
+}
+
+.pulse-rojo {
+    animation: pulse-rojo 1s ease;
+}
+
+/* Variantes para diferentes tipos de acciones */
+.mensaje-exito.creacion {
+    color: #28a745;
+}
+
+.mensaje-exito.edicion {
+    color: #28a745; /* Mismo color verde para edición también */
+}
+
+.mensaje-eliminacion.eliminacion {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* Efecto adicional para la eliminación */
+.notificacion-eliminacion {
+    border: 2px solid #dc3545;
+}
+
+.notificacion-exito {
+    border: 2px solid #28a745; /* Borde verde para éxito */
+}
+
+/* Estilos para permisos obligatorios */
+.permiso-obligatorio {
+    background-color: #f8f9fa;
+    border-left: 4px solid #28a745;
+    padding-left: 10px;
+}
+
+.badge-obligatorio {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.permiso-item input[disabled] {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.text-info {
+    color: #17a2b8;
+    font-size: 13px;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.text-info i {
+    margin-right: 5px;
+}
+
+/* --- PANEL DE ACCIONES ADMINISTRATIVAS --- */
+.panel-acciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 0 5px;
+}
+
+.accion-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 5px solid #ccc;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.accion-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.accion-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.accion-desc {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+/* Colores Específicos por Tarjeta */
+.card-auditoria { border-left-color: #6c757d; }
+.card-auditoria h3 { color: #5a6268; }
+
+.card-backup { border-left-color: #28a745; }
+.card-backup h3 { color: #218838; }
+
+.card-restore { border-left-color: #dc3545; }
+.card-restore h3 { color: #c82333; }
+
+/* Inputs y Botones dentro de las cards */
+.input-file-custom {
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.btn-full {
+    width: 100%;
+    justify-content: center;
+    margin: 0;
+}
